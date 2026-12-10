@@ -2,7 +2,7 @@ const callBtn = document.getElementById("callBtn");
 
 if (callBtn) {
   callBtn.addEventListener("click", function () {
-    alert("Calling Maria Binte Haque at +880 1712-334455");
+    alert("Calling customer at " + callBtn.dataset.phone);
   });
 }
 
@@ -110,17 +110,7 @@ if (form) {
       showSuccess(d2);
       showSuccess(d3);
       showSuccess(d4);
-      alert("Delivery Confirmed Successfully!");
-      document.getElementById("otpSection").innerHTML =
-        '<div class="msg-success">Delivery Confirmed Successfully!</div>' +
-        '<div class="card center-text">' +
-        '<div class="slip-title">ORDER DELIVERED</div>' +
-        '<div class="customer-name">Maria Binte Haque</div>' +
-        '<div class="order-code">#ORD-10475</div>' +
-        '<div class="dashed-line"></div>' +
-        '<div class="address-text">Status updated to Delivered</div>' +
-        '</div>' +
-        '<a href="index.html" class="btn-green">Back to Today\'s Queue</a>';
+      form.submit();
     }
   });
 }
